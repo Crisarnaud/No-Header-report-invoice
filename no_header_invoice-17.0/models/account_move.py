@@ -1,8 +1,0 @@
-import logging
-from odoo import fields, models, api, _
-
-_logger = logging.getLogger(__name__)
-
-
-class AccountMove(models.Model):
-    _inherit = "account.move"
