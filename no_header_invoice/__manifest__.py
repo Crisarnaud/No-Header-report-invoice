@@ -3,7 +3,7 @@
     'name': "Gestions des headers sur la facture",
     'summary': """Management header in invoice report""",
     'description': """Management header in invoice report""",
-    'author': "VEONE",
+    'author': "@crisarnaud",
     'version': '17.0',
     'category': 'Accounting',
     'depends': ['base', 'account', 'web'],
